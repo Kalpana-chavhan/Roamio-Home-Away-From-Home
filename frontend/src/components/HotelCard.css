@@ -1,0 +1,204 @@
+.hotel-card {
+  display: block;
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+  text-decoration: none;
+  color: inherit;
+}
+
+.hotel-card:hover {
+  box-shadow: var(--shadow-xl);
+  transform: translateY(-4px);
+}
+
+.hotel-card-image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.hotel-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.hotel-card:hover .hotel-card-image img {
+  transform: scale(1.06);
+}
+
+.hotel-card-overlay {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.hotel-type-badge {
+  padding: 5px 12px;
+  background: rgba(26,26,46,0.75);
+  backdrop-filter: blur(8px);
+  color: white;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 0.05em;
+}
+
+.featured-badge {
+  padding: 5px 12px;
+  background: var(--accent);
+  color: black;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.hotel-card-price {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  background: white;
+  border-radius: var(--radius);
+  padding: 8px 14px;
+  text-align: right;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.price-from {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--gray-400);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.price-amount {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  font-family: 'Playfair Display', serif;
+}
+
+.price-night {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+}
+
+.hotel-card-body {
+  padding: 20px;
+}
+
+.hotel-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.hotel-card-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  line-height: 1.3;
+  flex: 1;
+}
+
+.hotel-card-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.stars { display: flex; gap: 1px; }
+.star { font-size: 0.75rem; color: var(--gray-200); }
+.star.filled { color: var(--accent); }
+.star.half { color: var(--accent-light); }
+
+.rating-num {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--gray-700);
+}
+
+.hotel-card-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.82rem;
+  color: var(--gray-400);
+  margin-bottom: 10px;
+}
+
+.location-icon { font-size: 0.75rem; }
+
+.hotel-card-desc {
+  font-size: 0.85rem;
+  color: var(--gray-600);
+  line-height: 1.6;
+  margin-bottom: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hotel-card-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.amenity-tag {
+  padding: 3px 10px;
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  color: var(--gray-600);
+  font-weight: 500;
+}
+
+.amenity-more {
+  background: var(--accent-light);
+  border-color: var(--accent-light);
+  color: var(--accent-dark);
+}
+
+.hotel-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+  border-top: 1px solid var(--gray-100);
+}
+
+.review-count {
+  font-size: 0.8rem;
+  color: var(--gray-400);
+}
+
+.view-btn {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+  transition: var(--transition);
+}
+
+.hotel-card:hover .view-btn {
+  color: var(--primary);
+  transform: translateX(3px);
+}

@@ -1,0 +1,18 @@
+{
+  "name": "roamio",
+  "author": "Kalpana chavhan",
+  "version": "1.0.0",
+  "description": "Roamio - Full Stack MERN Hotel Booking Application",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "seed": "cd backend && node seed.js",
+    "dev-backend": "cd backend && npm run dev",
+    "dev-frontend": "cd frontend && npm start",
+    "dev": "concurrently \"npm run dev-backend\" \"npm run dev-frontend\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
