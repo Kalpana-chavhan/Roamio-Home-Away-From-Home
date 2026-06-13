@@ -24,7 +24,7 @@ const Login = () => {
     await login(form.email, form.password);
   };
 
-  const fillDemo = () => setForm({ email: 'john@demo.com', password: 'demo123' });
+  const fillDemo = () => setForm({ email: 'kalpana@demo.com', password: 'kalpana123' });
   const fillAdmin = () => setForm({ email: 'admin@roamio.com', password: 'admin123' });
 
   return (
@@ -86,7 +86,7 @@ const Login = () => {
                   className="password-toggle"
                   onClick={() => setShowPassword(!showPassword)}
                 >
-                  {showPassword ? <i class="fa-solid fa-lock"></i> : <i class="fa-solid fa-eye"></i>}
+                  {showPassword ? <i className="fa-solid fa-lock"></i> : <i className="fa-solid fa-eye"></i>}
                 </button>
               </div>
             </div>
@@ -99,8 +99,8 @@ const Login = () => {
           <div className="auth-demo">
             <p className="demo-label">Try demo accounts:</p>
             <div className="demo-btns">
-              <button className="demo-btn" onClick={fillDemo}><i class="fa-solid fa-user-tag"></i> Demo User</button>
-              <button className="demo-btn" onClick={fillAdmin}><i class="fa-solid fa-key"></i> Admin</button>
+              <button className="demo-btn" onClick={fillDemo}><i className="fa-solid fa-user-tag"></i> Demo User</button>
+              <button className="demo-btn" onClick={fillAdmin}><i className="fa-solid fa-key"></i> Admin</button>
             </div>
           </div>
 

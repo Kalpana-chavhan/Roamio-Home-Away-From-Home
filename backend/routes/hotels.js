@@ -37,20 +37,6 @@ router.get('/', async (req, res) => {
   }
 });
 
-// GET hotel by ID
-router.get('/:id', async (req, res) => {
-  try {
-    const hotel = await Hotel.findById(req.params.id).populate('rooms');
-    if (!hotel)
-      return res
-        .status(404)
-        .json({ success: false, message: 'Hotel not found' });
-    res.json({ success: true, hotel });
-  } catch (error) {
-    res.status(500).json({ success: false, message: error.message });
-  }
-});
-
 // GET hotels by city count
 router.get('/count/bycity', async (req, res) => {
   try {
@@ -75,6 +61,20 @@ router.get('/count/bytype', async (req, res) => {
       }))
     );
     res.json({ success: true, counts });
+  } catch (error) {
+    res.status(500).json({ success: false, message: error.message });
+  }
+});
+
+// GET hotel by ID
+router.get('/:id', async (req, res) => {
+  try {
+    const hotel = await Hotel.findById(req.params.id).populate('rooms');
+    if (!hotel)
+      return res
+        .status(404)
+        .json({ success: false, message: 'Hotel not found' });
+    res.json({ success: true, hotel });
   } catch (error) {
     res.status(500).json({ success: false, message: error.message });
   }

@@ -3,6 +3,7 @@ const dotenv = require('dotenv');
 const Hotel = require('./models/Hotel');
 const Room = require('./models/Room');
 const User = require('./models/User');
+const Booking = require('./models/Booking');
 
 dotenv.config();
 
@@ -1021,12 +1022,13 @@ const hotels = [
 
 const seedDatabase = async () => {
   try {
-    await mongoose.connect(MONGODB_URI);
+    await mongoose.connect(MONGODB_URI, { dbName: 'roamio' });
     console.log(' Connected to MongoDB');
 
     await Hotel.deleteMany({});
     await Room.deleteMany({});
     await User.deleteMany({});
+    await Booking.deleteMany({});
     console.log('  Cleared existing data');
 
    
@@ -1113,6 +1115,7 @@ const seedDatabase = async () => {
     console.log(` Total hotels in DB: ${count}`);
     console.log('─────────────────────────────────────\n');
 
+    await mongoose.disconnect();
     process.exit(0);
   } catch (err) {
     console.error('Seed error:', err.message);

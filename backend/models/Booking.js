@@ -63,7 +63,7 @@ const bookingSchema = new mongoose.Schema(
 bookingSchema.pre('save', function (next) {
   if (!this.confirmationCode) {
     this.confirmationCode =
-      'RMO-' + Math.random().toString(36).substr(2, 9).toUpperCase();
+      'RMO-' + Math.random().toString(36).slice(2, 11).toUpperCase();
   }
   next();
 });
