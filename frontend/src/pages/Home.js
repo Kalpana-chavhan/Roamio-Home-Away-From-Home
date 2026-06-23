@@ -53,18 +53,17 @@ const Home = () => {
           <div className="hero-overlay" />
         </div>
         <div className="hero-content container">
-          <div className="hero-badge"> <i class="fa-solid fa-star"></i>Over 10,000 Curated Properties</div>
           <h1 className="hero-title">
             Find Your Perfect<br />
             <em>Home Away From Home</em>
           </h1>
           <p className="hero-subtitle">
-            Discover handpicked hotels, resorts, and villas across the world's most breathtaking destinations
+            Discover hotels, resorts, and villas across the world's most breathtaking destinations
           </p>
           <div className="hero-search">
             <SearchBar />
           </div>
-          <div className="hero-stats">
+          {/* <div className="hero-stats">
             <div className="stat"><span className="stat-num">10K+</span><span className="stat-label">Properties</span></div>
             <div className="stat-divider" />
             <div className="stat"><span className="stat-num">180+</span><span className="stat-label">Countries</span></div>
@@ -72,7 +71,7 @@ const Home = () => {
             <div className="stat"><span className="stat-num">2M+</span><span className="stat-label">Happy Guests</span></div>
             <div className="stat-divider" />
             <div className="stat"><span className="stat-num">4.9★</span><span className="stat-label">Average Rating</span></div>
-          </div>
+          </div> */}
         </div>
         <div className="hero-scroll-hint">
           <span>Scroll to explore</span>
@@ -83,7 +82,7 @@ const Home = () => {
       {/* Property Types */}
       <section className="section section-types container">
         <div className="section-header">
-          <span className="section-tag">Browse by Type</span>
+          {/* <span className="section-tag">Browse by Type</span> */}
           <h2 className="section-title">What Are You Looking For?</h2>
           <p className="section-sub">From romantic hideaways to family resorts, we have something for every kind of traveller</p>
         </div>
@@ -102,7 +101,7 @@ const Home = () => {
       <section className="section section-featured">
         <div className="container">
           <div className="section-header">
-            <span className="section-tag">Handpicked</span>
+            {/* <span className="section-tag">Handpicked</span> */}
             <h2 className="section-title">Featured Stays</h2>
             <p className="section-sub">Exceptional properties selected by our travel experts</p>
           </div>
@@ -117,7 +116,7 @@ const Home = () => {
           )}
           <div className="section-cta">
             <Link to="/hotels" className="btn btn-dark btn-lg">
-              View All Properties →
+              View All Properties 
             </Link>
           </div>
         </div>
@@ -126,7 +125,7 @@ const Home = () => {
       {/* Top Destinations */}
       <section className="section section-destinations container">
         <div className="section-header">
-          <span className="section-tag">Trending</span>
+          {/* <span className="section-tag">Trending</span> */}
           <h2 className="section-title">Top Destinations</h2>
           <p className="section-sub">The world's most sought-after travel spots right now</p>
         </div>
